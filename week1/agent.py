@@ -18,7 +18,7 @@ def get_llm():
         from langchain_ollama import ChatOllama
         return ChatOllama(model=os.getenv("OLLAMA_MODEL", "llama3.1"), temperature=0)
     from langchain_groq import ChatGroq
-    return ChatGroq(model=os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"), temperature=0)
+    return ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0)
 
 
 class Verdict(BaseModel):
