@@ -1,6 +1,6 @@
 # Week 1 Resources: LLM basics, tool calling and a finance crash course
 
-Expected time: **6–8 hours**. Go in order. Don't worry if some of it feels new, that's the point of week 1.
+Expected time: **6 to 8 hours**. Go in order. Don't worry if some of it feels new, that's the point of week 1.
 
 ## Part A: How LLMs work (~2.5 hrs)
 - **Intro to Large Language Models**, Andrej Karpathy (YouTube, ~1 hr). Watch this first.
@@ -22,4 +22,4 @@ Expected time: **6–8 hours**. Go in order. Don't worry if some of it feels new
 - **TradingAgents: Multi-Agents LLM Financial Trading Framework** (Xiao et al., 2024): https://arxiv.org/abs/2412.20138. Read the abstract and look at the architecture figure.
 - Code: https://github.com/TauricResearch/TradingAgents
 
-➡️ Assignment: [`week1/README.md`](../week1/README.md)
+Assignment: [`week1/README.md`](../week1/README.md)
