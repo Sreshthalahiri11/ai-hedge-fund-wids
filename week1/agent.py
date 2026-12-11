@@ -46,7 +46,7 @@ def run(question: str, max_steps: int = 6) -> Verdict:
         if not ai.tool_calls:
             break
         for call in ai.tool_calls:
-            print(f"  🔧 {call['name']}({call['args']})")
+            print(f"  [tool] {call['name']}({call['args']})")
             try:
                 result = tool_map[call["name"]].invoke(call["args"])
             except Exception as e:  # e.g. get_ratios not finished yet
@@ -61,6 +61,6 @@ def run(question: str, max_steps: int = 6) -> Verdict:
 
 if __name__ == "__main__":
     q = sys.argv[1] if len(sys.argv) > 1 else "Is TCS more profitable than Infosys right now?"
-    print(f"❓ {q}")
+    print(f"Q: {q}")
     answer = run(q)
     print(answer.model_dump_json(indent=2))
