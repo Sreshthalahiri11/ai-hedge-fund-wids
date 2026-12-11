@@ -1,23 +1,23 @@
-# Build Your Own AI Hedge Fund 🤖📈
-### Multi-agent LLMs that research, debate and trade Indian stocks · WiDS 6.0
+# Build Your Own AI Hedge Fund
+### Multi-agent LLMs that research, debate and trade Indian stocks | WiDS 6.0
 
 When an equity analyst covers a stock, they read a 300-page annual report, go through the earnings call, check the news, look at the price trend, and argue both sides before they put a rating on it. In this project we build a team of AI agents that does that whole process for NIFTY 50 stocks.
 
 ```
- Fundamental Analyst ─┐
- Sentiment Analyst  ──┼──▶  Bull 🐂 vs Bear 🐻 debate ──▶ Risk Manager ──▶ Portfolio Manager ──▶ BUY / HOLD / SELL
- Technical Analyst  ──┘
+ Fundamental Analyst --+
+ Sentiment Analyst   --+--> Bull vs Bear debate --> Risk Manager --> Portfolio Manager --> BUY / HOLD / SELL
+ Technical Analyst   --+
 ```
 
 Everything runs on **free or open models**, so you don't need paid API keys, and you don't need a finance background either.
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 | Week | What we build | Resources |
 |---|---|---|
-| 1 | LLM basics, tool calling, finance crash course | [`resources/week1.md`](resources/week1.md) · [`week1/`](week1/) |
+| 1 | LLM basics, tool calling, finance crash course | [`resources/week1.md`](resources/week1.md), [`week1/`](week1/) |
 | 2 | Fundamental Analyst: agentic RAG over annual reports | coming soon |
 | 3 | Sentiment and Technical Analysts (as MCP servers) | coming soon |
 | 4 | The full multi-agent firm in LangGraph | coming soon |
@@ -28,7 +28,7 @@ New folders get added each week, so run `git pull` at the start of every week.
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ```bash
 git clone https://github.com/Sreshthalahiri11/ai-hedge-fund-wids.git
@@ -53,7 +53,7 @@ Google Colab works too: clone the repo in a cell and use Groq.
 
 ---
 
-## 📬 How submissions work
+## How submissions work
 
 1. Fork this repo (or make your own) and push your work to it every week.
 2. Every weekly folder has a `README.md` with that week's assignment.
